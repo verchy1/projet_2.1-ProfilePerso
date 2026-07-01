@@ -1,11 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Page de Profil Personnel</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <h1>OBA VERCHY Fresnel Alphonse</h1>
+
+    <div>
+      <img
+        src="../projet_2.1-ProfilePerso/asset/moi.jpeg"
+        alt="photo de profil"
+        width="200"
+      />
+    </div>
+
+    <p>
+      Je suis un développeur web passionné par la création de sites web
+      interactifs et modernes.
+    </p>
+
+    <!-- Liste de compétences -->
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+    </ul>
+
+    <!-- Section de formations -->
+    <dl>
+      <dt>Formation</dt>
+      <dd>Bachelor en Informatique</dd>
+    </dl>
+
+    <!-- Lien vers vos réseaux sociaux -->
+    <p>
+      <a
+        href="https://www.linkedin.com/in/fresnel-alphonse-oba-verchy-48968225b/"
+        target="_blank"
+        >LinkedIn</a
+      >
+      |
+      <a href="https://github.com/verchy1" target="_blank">GitHub</a>
+    </p>
+
+    <!-- contact -->
+    <div>
+      <h2>Contacter moi</h2>
+      <form method="post">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+  </body>
 </html>
